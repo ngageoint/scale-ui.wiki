@@ -1,6 +1,6 @@
 # The Scale UI can be customized. 
 
-To change the primary color for the Scale Navigation and logo edit the assets/appConfig.json file. 
+To change the primary color for the Scale navigation and logo edit the assets/appConfig.json file. 
 
 Replace the default variables with the desired colors:
 
