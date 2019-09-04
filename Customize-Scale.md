@@ -19,7 +19,16 @@ Green/Kraken:
     "secondaryLightColor": "#7efc44", 
 
     "secondaryDarkColor": "#3d6e31" 
+
  
+Red/Prod: 
+
+    "primaryColor": "#d12b1f", 
+
+    "secondaryLightColor": "#ed3c2f", 
+
+    "secondaryDarkColor": "#b52016" 
+
 
 Pink/Purple: 
 
