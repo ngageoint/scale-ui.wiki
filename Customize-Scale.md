@@ -12,13 +12,13 @@ Replace the default variables with the desired colors:
 
 # Some suggested color options
 
-Green:
+Green/Kraken:
 
     "primaryColor": "#529D39", 
 
     "secondaryLightColor": "#7efc44", 
 
-    "secondaryDarkColor": "#3e9913" 
+    "secondaryDarkColor": "#3d6e31" 
  
 
 Pink/Purple: 
