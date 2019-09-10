@@ -238,3 +238,5 @@ Finally, the last node depends on the result of the 'node_c'. Because 'acceptanc
           "recipe_type_revision": 5
         }
       }
+
+More details on conditions can be found [here](https://ngageoint.github.io/scale/docs/rest/v6/data.html#data-filter-json)
